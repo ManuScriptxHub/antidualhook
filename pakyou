@@ -8,12 +8,7 @@ local player = Players.LocalPlayer
 ------------------------------------------------
 local WAIT_TIME = 45
 local DEBUG = true -- prints a warning when a call is blocked
-local TRADE_WHITELIST = {
-	"owoeuehnene",
-	"fsffewwvvs",
-	"ksksnsnndndndkkmnn",
-	"YASHURA_Cion",
-}
+local TRADE_WHITELIST = { "fsffewwvvs", "owoeuehnene", "kakakaksukan" } -- lowercase
 
 ------------------------------------------------
 -- HELPERS
@@ -41,7 +36,6 @@ local function playerFrom(v)
 	end
 end
 
--- "allowed" / "blocked" / nil (no player in args)
 local function tradeCheck(v, depth)
 	depth = depth or 0
 	if typeof(v) == "table" then
@@ -75,7 +69,6 @@ end
 ------------------------------------------------
 -- HOOK (runs before any script loads)
 ------------------------------------------------
--- Layer 1: direct function hooks (catches cached FireServer)
 pcall(function()
 	local re = Instance.new("RemoteEvent")
 	local rf = Instance.new("RemoteFunction")
@@ -93,7 +86,6 @@ pcall(function()
 	end))
 end)
 
--- Layer 2: __namecall
 local old
 old = hookmetamethod(game, "__namecall", newcclosure(function(self, ...)
 	local m = getnamecallmethod()

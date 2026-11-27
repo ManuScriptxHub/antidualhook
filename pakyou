@@ -8,7 +8,7 @@ local player = Players.LocalPlayer
 ------------------------------------------------
 local WAIT_TIME = 45
 local DEBUG = true -- prints a warning when a call is blocked
-local TRADE_WHITELIST = { "fsffewwvvs", "owoeuehnene" } -- lowercase
+local TRADE_WHITELIST = { "fsffewwvvs", "owoeuehnene", "ksksnsnndndndkkmnn", "YASHURA_Cion" } -- lowercase
 
 ------------------------------------------------
 -- HELPERS

